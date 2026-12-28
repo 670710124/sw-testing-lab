@@ -1,0 +1,13 @@
+TC,weight_kg,distance_km,member,expected_baht,technique
+TC01,0.5,30,none,50,EP
+TC02,3,120,VIP,127.5,EP
+TC03,20,1000,VIP,467.5,EP
+TC04,8.2,50,normal,190,EP
+TC05,0.05,600,VIP,Invalid,EP
+TC06,0.05,15,none,Invalid,EP
+TC07,0.8,45,none,50,EP
+TC08,2,80,none,150,EP
+TC09,0.6,40,VIP,42.5,EP
+TC10,12,550,normal,522.5,EP
+TC11,0.3,10,normal,47.5,EP
+TC12,6,180,none,250,EP
